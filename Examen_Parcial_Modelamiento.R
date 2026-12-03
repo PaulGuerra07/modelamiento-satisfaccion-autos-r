@@ -6,7 +6,6 @@ library(rpart.plot)
 library(caret)
 library(randomForest)
 
-##Importacion de los datos (el archivo no trae encabezados)##
 datos <- read.csv("car.data.csv", header = FALSE)
 colnames(datos) <- c("precio_pagado", "costo_mantenimiento", "numero_puertas", "numero_pasajeros",
                      "tamano_maletero", "nivel_seguridad", "nivel_satisfaccion")
